@@ -69,3 +69,78 @@ src/
 │
 └── types/
     └── result.ts
+⚙️ Installation
+
+Clone the repository:
+
+git clone https://github.com/buddherohit/credex-ai-audit-v2.git
+
+Move into the project folder:
+
+cd credex-ai-audit-v2
+
+Install dependencies:
+
+npm install
+
+Run development server:
+
+npm run dev
+
+Open:
+
+http://localhost:3000
+📊 Dashboard Features
+
+The dashboard provides:
+
+Estimated Monthly Savings
+Annual Savings Calculation
+Optimized AI Plan Suggestions
+Spend Comparison Charts
+AI Recommendation Cards
+Downloadable PDF Reports
+📄 PDF Export
+
+Users can export the complete AI audit report as a professional PDF document using:
+
+html2canvas
+jsPDF
+🎯 Purpose
+
+The goal of this project is to help startups and teams reduce unnecessary AI subscription costs by analyzing tool usage and recommending optimized plans.
+
+🚀 Future Improvements
+OpenAI API Integration
+Authentication System
+Multi-Team Dashboard
+Real Pricing API
+Database Integration
+AI Generated Recommendations
+Cloud Deployment
+👨‍💻 Author
+Rohit Buddhe
+
+Computer Engineering Student
+Frontend & Full Stack Developer
+
+GitHub:
+https://github.com/buddherohit
+
+📜 License
+
+This project is built for educational and internship purposes.
+
+
+Save this as:
+
+```text id="m7x2q8"
+README.md
+
+inside your project root folder.
+
+Then push again:
+
+git add .
+git commit -m "docs: add professional README"
+git push origin main
